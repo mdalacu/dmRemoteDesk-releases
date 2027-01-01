@@ -1,5 +1,7 @@
 # dmRemoteDesk - releases
 
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/mdalacu)
+
 **dmRemoteDesk** is remote desktop and device management on a server of your own, by **Dalacu Marius** - [sites.google.com/site/dmsimpleapps](https://sites.google.com/site/dmsimpleapps).
 
 - **The server** holds accounts, rights and the list of computers, and brings viewers and computers together.
@@ -36,3 +38,9 @@ This is young software of one author. Nobody from outside has examined its secur
 
 ## Reporting a problem
 Open an [issue](https://github.com/mdalacu/dmRemoteDesk-releases/issues) with the version (`dmrdserver --version`, `dmrdagent --version`), the system, and what you did. Logs can hold names and addresses of your computers: look through them before you post them. A hole in the security: not as an issue, by "Report a vulnerability" on the page "Security".
+
+## Support
+
+dmRemoteDesk is free, at home and at work, with nothing kept back. If it saves you time, you can buy me a coffee. It helps me keep working on it. Thank you!
+
+<a href="https://buymeacoffee.com/mdalacu"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black&style=for-the-badge"></a>
